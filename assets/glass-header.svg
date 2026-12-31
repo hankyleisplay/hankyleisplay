@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" role="img" aria-labelledby="title">
+  <title id="title">Hanson / Aether - local-first, open source</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071728"/><stop offset=".55" stop-color="#183e55"/><stop offset="1" stop-color="#3c286e"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity=".03"/></linearGradient>
+  </defs>
+  <style>@keyframes drift { 50% { transform: translate(18px,-8px); } } .orb { animation: drift 8s ease-in-out infinite; } @media (prefers-reduced-motion: reduce) { .orb { animation: none; } }</style>
+  <rect width="800" height="200" rx="26" fill="url(#bg)"/>
+  <g class="orb" opacity=".30"><circle cx="675" cy="72" r="54" fill="#74e6f6"/><circle cx="725" cy="134" r="40" fill="#b29bff"/></g>
+  <rect x="18" y="18" width="764" height="164" rx="22" fill="url(#glass)" stroke="#d6f5ff" stroke-opacity=".42"/>
+  <path d="M45 46 Q200 8 390 35 T755 44" fill="none" stroke="#ffffff" stroke-opacity=".28"/>
+  <circle cx="672" cy="100" r="54" fill="none" stroke="#e2faff" stroke-opacity=".45"/>
+  <ellipse cx="672" cy="100" rx="78" ry="30" fill="none" stroke="#bbddff" stroke-opacity=".58" transform="rotate(-20 672 100)"/>
+  <text x="66" y="91" fill="#f4fbff" font-family="system-ui, sans-serif" font-size="39" font-weight="700" letter-spacing="1">HANSON // AETHER</text>
+  <text x="68" y="120" fill="#c7edfa" font-family="system-ui, sans-serif" font-size="16" letter-spacing="2">VIBE CODER / TAIWAN</text>
+  <text x="68" y="151" fill="#e1f6ff" font-family="system-ui, sans-serif" font-size="12" letter-spacing="1">LOCAL-FIRST / OPEN SOURCE / AETHER SERIES</text>
+  <circle cx="723" cy="63" r="4" fill="#efffff"/><circle cx="613" cy="126" r="3" fill="#c4fbff"/>
+</svg>
