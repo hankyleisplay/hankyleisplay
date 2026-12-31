@@ -1,10 +1,14 @@
-# Hi, I'm HANSON 👋
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:164E63,100:6D28D9&height=180&section=header&text=HANSON%20%2F%2F%20AETHER&fontSize=38&fontColor=E0FBFC&fontAlignY=38&desc=VIBE%20CODER%20%7C%20TAIWAN&descAlignY=58&descSize=16" alt="HANSON // AETHER" /></p>
+<p align="center"><img src="https://github.com/hankyleisplay.png" width="160" alt="Hanson's anime avatar" /></p>
+<h2 align="center">&#x2726; &#x96FB;&#x8133;&#x4E16;&#x754C;&#x3078;&#x3088;&#x3046;&#x3053;&#x305D; &#x2726;</h2>
+<p align="center">Creating a little universe, one project at a time.<br />LOCAL-FIRST &#x2727; OPEN SOURCE &#x2727; AETHER SERIES</p>
+<p align="center"><img src="https://img.shields.io/badge/Rust-0B1020?style=for-the-badge&logo=rust&logoColor=00D9FF" alt="Rust" /> <img src="https://img.shields.io/badge/Tauri-0B1020?style=for-the-badge&logo=tauri&logoColor=00D9FF" alt="Tauri" /> <img src="https://img.shields.io/badge/TypeScript-0B1020?style=for-the-badge&logo=typescript&logoColor=A78BFA" alt="TypeScript" /></p>
 
 **Vibe Coder from Taiwan 🇹🇼** — building the **Aether series**: local-first, open-source apps with Rust, Tauri & TypeScript.
 
 > 本機優先、隱私、開源、高度自訂 — 這是我做每個專案的原則。
 
-## ✨ Aether Series
+## &#x2726; EPISODE 01 // Aether Series
 
 | Project | Description |
 |---|---|
@@ -14,7 +18,7 @@
 | [AetherIDE](https://github.com/hankyleisplay/AetherIDE) | Windows 11 原生 WinUI 3 IDE <br>Native Windows 11 IDE built with WinUI 3 |
 | [AetherFiles](https://github.com/hankyleisplay/AetherFiles) | Aether 系列檔案管理器（開發中） <br>Aether file manager (in development) |
 
-## 🛠️ More Projects
+## &#x2726; EPISODE 02 // More Projects
 
 - 💰 [MoneyPi](https://github.com/hankyleisplay/moneypi) — 個人資產追蹤，資料只存在你的電腦 / Personal asset tracker with data kept on your computer.
 - 💬 [Whistle-Chat](https://github.com/hankyleisplay/Whistle-Chat) — 端對端加密即時通訊 / End-to-end encrypted instant messaging.
@@ -22,12 +26,14 @@
 - 🏎️ [Turbo-Overdose](https://hankyleisplay.github.io/Turbo-Overdose/) — Three.js 3D 街頭賽車，瀏覽器直接玩 / A Three.js 3D street-racing game playable in the browser.
 - 🏀 [Rim-Breaker](https://github.com/hankyleisplay/Rim-Breaker) — Three.js 3D 籃球遊戲 / A Three.js 3D basketball game.
 
-## 🧰 Tech Stack
+## &#x2726; EPISODE 03 // Tech Stack
 
 `Rust` `TypeScript` `Python` `Kotlin` `Dart` `C#` · Tauri · React · Flutter · Jetpack Compose · Three.js
 
-## 🎧 Beyond Code
+## &#x2726; SIDE QUEST // Beyond Code
 
 音樂（電子／流行）、隨身無損播放器與有線耳機、Minecraft、智慧家庭。
 
 🌐 [hankyle.com](https://hankyle.com)
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:164E63,100:6D28D9&height=120&section=footer&text=TO%20BE%20CONTINUED...&fontSize=24&fontColor=E0FBFC&fontAlignY=65" alt="To be continued" /></p>
