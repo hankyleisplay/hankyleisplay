@@ -12,6 +12,7 @@
 
 | Project | Description |
 |---|---|
+| [AetherDynamic](https://github.com/hankyleisplay/AetherDynamic) | Android 動態島式通知與媒體控制<br>Dynamic-island-style notifications and media controls for Android |
 | [Aether Uninstaller](https://github.com/hankyleisplay/AetherUninstallTool) | 輕量、快速、安全的跨平台應用程式解除安裝與深度清理工具 <br>Cross-platform uninstaller and deep-cleanup tool |
 | [AetherAI Studio](https://github.com/hankyleisplay/AetherAI-Studio) | 本機與雲端雙模的自主 AI Agent 工作室 <br>Autonomous AI agent workspace for local and cloud models |
 | [AetherMusic](https://github.com/hankyleisplay/AetherMusic) | 跨平台雲端與 Hi-Res 音樂播放器，繁體中文歌詞 <br>Cross-platform cloud and Hi-Res music player with Traditional Chinese lyrics |
