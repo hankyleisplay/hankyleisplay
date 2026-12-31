@@ -1,4 +1,4 @@
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:164E63,100:6D28D9&height=180&section=header&text=HANSON%20%2F%2F%20AETHER&fontSize=38&fontColor=E0FBFC&fontAlignY=38&desc=VIBE%20CODER%20%7C%20TAIWAN&descAlignY=58&descSize=16" alt="HANSON // AETHER" /></p>
+<img src="https://raw.githubusercontent.com/hankyleisplay/hankyleisplay/refs/heads/main/assets/glass-header.svg" width="800" alt="Hanson / Aether: local-first, open source">
 <p align="center"><img src="https://github.com/hankyleisplay.png" width="160" alt="Hanson's anime avatar" /></p>
 <h2 align="center">&#x2726; &#x96FB;&#x8133;&#x4E16;&#x754C;&#x3078;&#x3088;&#x3046;&#x3053;&#x305D; &#x2726;</h2>
 <p align="center">Creating a little universe, one project at a time.<br />LOCAL-FIRST &#x2727; OPEN SOURCE &#x2727; AETHER SERIES</p>
